@@ -7,12 +7,10 @@ With this NBA Shot chart analysis app, a user should be able to
 
 - [ ] See individual's players shot chart data with interactive frontend design.
 - [ ] Search up top players in the NBA and give data statistics.
-- [ ] Compare each player's seasons statistically on the amount of shots they took accordingly.
 
 ### Bonus:
 
-- [ ] Team?
-- [ ] A
+- [ ] Compare each player's seasons statistically on the amount of shots they took accordingly.
 
 ### Wireframes 
 ![](https://i.pinimg.com/originals/9b/48/3e/9b483e534e9ca62e22fb84c568188648.png)
@@ -21,7 +19,7 @@ With this NBA Shot chart analysis app, a user should be able to
 
 This project will be implemented with the following technologies:
 
-React & Javascript: Create an interactive user interface
+Javascript, CSS, HTML: Create an interactive user interface
 NBA Stats API: Data to be used for visualization
 D3 Library: Visualizes data from the API t
 
