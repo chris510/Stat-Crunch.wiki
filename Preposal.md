@@ -14,6 +14,8 @@ With this NBA Shot chart analysis app, a user should be able to
 - [ ] Team?
 - [ ] A
 
+### Wireframes 
+![](https://pin.it/c5xq4ykpncuvqr)
 
 ### Architecture and Technologies
 
